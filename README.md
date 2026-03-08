@@ -27,3 +27,7 @@ Para aplicar cambios de datos en una base existente:
 ```bash
 docker-compose run --rm web-dev odoo -d openlab-dev -u l10n_ec_bank_code_compat --stop-after-init
 ```
+
+## Licencia
+
+Este modulo se distribuye bajo licencia `AGPL-3`. Ver archivo `LICENSE`.
